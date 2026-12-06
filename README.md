@@ -8,7 +8,8 @@ Reusable Laravel classes for working with [JSON:API](https://jsonapi.org/).
 
 ## Introduction
 
-When using JSON:API 
+When using JSON:API there are plenty of common/recurring requirements. This is a collection of tools to centralise 
+and standardise this code.
 
 ## Classes
 
