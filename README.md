@@ -1,2 +1,22 @@
-# laravel-json-api-tools
-A general set of tools and resources for using JSON:API with laravel
+# Laravel JSON:API Tools
+
+Reusable Laravel classes for working with [JSON:API](https://jsonapi.org/).
+
+[![Latest Version](https://img.shields.io/github/v/release/floor9design-ltd/laravel-json-api-tools?include_prereleases&style=plastic)](https://github.com/floor9design-ltd/laravel-json-api-tools/releases)
+[![Packagist](https://img.shields.io/packagist/v/floor9design/laravel-json-api-tools?style=plastic)](https://packagist.org/packages/floor9design/laravel-json-api-tools)
+[![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=plastic)](LICENCE.md)
+
+## Introduction
+
+When using JSON:API 
+
+## Classes
+
+- [`JsonApiRequest`](docs/json-api-request.md) — A base Laravel form request for validating a JSON:API payload containing a single resource and reading its validated type, ID and attributes.
+
+## Credits
+
+- [Floor9design](https://floor9design.com)
+- [Rick Morice](https://github.com/elb98rm)
+
+As always, a GitHub watch, star or follow is appreciated!
